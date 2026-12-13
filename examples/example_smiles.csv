@@ -1,0 +1,16 @@
+Compound_ID,SMILES,Series
+CMPD_001,CCO,Alcohol
+CMPD_002,CCCO,Alcohol
+CMPD_003,CC(C)O,Alcohol
+CMPD_004,c1ccccc1,Aromatic
+CMPD_005,Cc1ccccc1,Aromatic
+CMPD_006,Oc1ccccc1,Aromatic
+CMPD_007,CC(=O)O,Acid
+CMPD_008,CCC(=O)O,Acid
+CMPD_009,CCN,Amine
+CMPD_010,CCCN,Amine
+CMPD_011,c1ccncc1,Heteroaromatic
+CMPD_012,CCOC(=O)C,Ester
+CMPD_013,CCO,Alcohol
+CMPD_014,not_a_smiles,QC_example
+CMPD_015,O=C(O)c1ccccc1,Aromatic acid
