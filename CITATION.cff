@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ChemCluster: Molecular Similarity and Chemical Space Clustering"
+authors:
+  - family-names: Mazumder
+    given-names: Adhish
+version: 0.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/AdhishMazumder/ChemCluster"
+keywords:
+  - cheminformatics
+  - molecular similarity
+  - Morgan fingerprints
+  - Tanimoto similarity
+  - hierarchical clustering
+  - chemical space
