@@ -7,7 +7,6 @@
 [![RDKit](https://img.shields.io/badge/Cheminformatics-RDKit-2B7A78)](https://www.rdkit.org/)
 [![Analysis](https://img.shields.io/badge/Analysis-Molecular%20Similarity%20%7C%20Clustering-8A5CF6)](#features)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Notebook validation](https://github.com/AdhishMazumder/ChemCluster/actions/workflows/notebook-check.yml/badge.svg)](https://github.com/AdhishMazumder/ChemCluster/actions/workflows/notebook-check.yml)
 
 ## Overview
 
@@ -184,8 +183,7 @@ See [`requirements.txt`](requirements.txt) for package constraints.
 
 ## Citation
 
-If you use or adapt this workflow, cite the repository version used in your analysis. For archival citation, create a release and connect the repository to Zenodo to obtain a DOI.
-
+If you use or adapt this workflow, cite the repository version used in your analysis. 
 ```bibtex
 @software{mazumder_chemcluster,
   author = {Mazumder, Adhish},
